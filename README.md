@@ -19,7 +19,8 @@ A Monte Carlo portfolio risk simulation engine featuring correlated asset return
 A Jupyter Notebook-based project exploring quantitative methods.
 
 ### Technologies
-- PythonJava
+- Python
+- Java
 - JavaScript
 - SQL
 - Git
